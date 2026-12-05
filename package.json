@@ -1,0 +1,38 @@
+{
+  "name": "signal-stack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Company Intelligence & Executive Briefing Engine (Signal Stack)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "seed:demos": "node --experimental-strip-types scripts/run-demos.ts",
+    "audit:run": "node --experimental-strip-types scripts/run-audit.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "fast-xml-parser": "^5.0.0",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.0",
+    "node-cron": "^4.0.0",
+    "playwright-core": "^1.52.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "robots-parser": "^3.0.1",
+    "unpdf": "^0.12.1",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
